@@ -4,8 +4,8 @@
 ChispaLab
 
 ## Integrantes
-- Dilan Garcia — 
-- Steven Lerma — 
+- Dilan Garcia 
+- Steven Lerma 
 - Isabella Perez 
 
 ## App en PartyRock
@@ -145,6 +145,3 @@ Si se escriben menos de 3 o más de 7 conceptos, la app pide amablemente corregi
 ![Entrada de conceptos de la app](capturas/entrada-conceptos.png)
 
 ![Ideas a desarrollar generadas por la app](capturas/ideas-a-desarrollar.png)
-
-## Siguiente paso
-Agregar un botón o widget **"Hazlo más extraño"**: si la persona no queda satisfecha con las conexiones, la IA buscaría relaciones todavía menos evidentes entre sus temas, manteniendo la coherencia lógica y explicando el porqué. Así podría explorar varias veces con los mismos conceptos y descubrir ideas que no esperaba.
